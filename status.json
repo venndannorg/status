@@ -1,0 +1,468 @@
+{
+  "checkedAt": "2026-12-06T17:19:23.856Z",
+  "current": {
+    "api": {
+      "state": "up",
+      "ms": 272,
+      "detail": "",
+      "at": "2026-12-06T17:19:23.856Z"
+    },
+    "website": {
+      "state": "up",
+      "ms": 233,
+      "detail": "",
+      "at": "2026-12-06T17:19:23.856Z"
+    },
+    "app": {
+      "state": "up",
+      "ms": 227,
+      "detail": "",
+      "at": "2026-12-06T17:19:23.856Z"
+    }
+  },
+  "days": {
+    "2026-11-13": {
+      "api": {
+        "checks": 3,
+        "failed": 0,
+        "slowestMs": 486
+      },
+      "website": {
+        "checks": 3,
+        "failed": 0,
+        "slowestMs": 323
+      },
+      "docs": {
+        "checks": 3,
+        "failed": 0,
+        "slowestMs": 317
+      },
+      "console": {
+        "checks": 3,
+        "failed": 0,
+        "slowestMs": 314
+      },
+      "app": {
+        "checks": 2,
+        "failed": 0,
+        "slowestMs": 209
+      }
+    },
+    "2026-11-14": {
+      "api": {
+        "checks": 36,
+        "failed": 0,
+        "slowestMs": 1181
+      },
+      "website": {
+        "checks": 36,
+        "failed": 0,
+        "slowestMs": 1382
+      },
+      "docs": {
+        "checks": 16,
+        "failed": 0,
+        "slowestMs": 690
+      },
+      "console": {
+        "checks": 16,
+        "failed": 0,
+        "slowestMs": 1352
+      },
+      "app": {
+        "checks": 36,
+        "failed": 0,
+        "slowestMs": 723
+      }
+    },
+    "2026-11-15": {
+      "api": {
+        "checks": 34,
+        "failed": 0,
+        "slowestMs": 656
+      },
+      "website": {
+        "checks": 34,
+        "failed": 0,
+        "slowestMs": 778
+      },
+      "app": {
+        "checks": 34,
+        "failed": 0,
+        "slowestMs": 629
+      }
+    },
+    "2026-11-16": {
+      "api": {
+        "checks": 19,
+        "failed": 0,
+        "slowestMs": 596
+      },
+      "website": {
+        "checks": 19,
+        "failed": 0,
+        "slowestMs": 740
+      },
+      "app": {
+        "checks": 19,
+        "failed": 0,
+        "slowestMs": 604
+      }
+    },
+    "2026-11-17": {
+      "api": {
+        "checks": 27,
+        "failed": 0,
+        "slowestMs": 567
+      },
+      "website": {
+        "checks": 27,
+        "failed": 0,
+        "slowestMs": 751
+      },
+      "app": {
+        "checks": 27,
+        "failed": 0,
+        "slowestMs": 590
+      }
+    },
+    "2026-11-18": {
+      "api": {
+        "checks": 26,
+        "failed": 0,
+        "slowestMs": 562
+      },
+      "website": {
+        "checks": 26,
+        "failed": 0,
+        "slowestMs": 695
+      },
+      "app": {
+        "checks": 26,
+        "failed": 0,
+        "slowestMs": 599
+      }
+    },
+    "2026-11-19": {
+      "api": {
+        "checks": 26,
+        "failed": 0,
+        "slowestMs": 570
+      },
+      "website": {
+        "checks": 26,
+        "failed": 0,
+        "slowestMs": 731
+      },
+      "app": {
+        "checks": 26,
+        "failed": 0,
+        "slowestMs": 571
+      }
+    },
+    "2026-11-20": {
+      "api": {
+        "checks": 26,
+        "failed": 0,
+        "slowestMs": 561
+      },
+      "website": {
+        "checks": 26,
+        "failed": 0,
+        "slowestMs": 1362
+      },
+      "app": {
+        "checks": 26,
+        "failed": 0,
+        "slowestMs": 559
+      }
+    },
+    "2026-11-21": {
+      "api": {
+        "checks": 32,
+        "failed": 0,
+        "slowestMs": 512
+      },
+      "website": {
+        "checks": 32,
+        "failed": 0,
+        "slowestMs": 647
+      },
+      "app": {
+        "checks": 32,
+        "failed": 0,
+        "slowestMs": 553
+      }
+    },
+    "2026-11-22": {
+      "api": {
+        "checks": 30,
+        "failed": 0,
+        "slowestMs": 543
+      },
+      "website": {
+        "checks": 30,
+        "failed": 0,
+        "slowestMs": 750
+      },
+      "app": {
+        "checks": 30,
+        "failed": 0,
+        "slowestMs": 576
+      }
+    },
+    "2026-11-23": {
+      "api": {
+        "checks": 24,
+        "failed": 0,
+        "slowestMs": 530
+      },
+      "website": {
+        "checks": 24,
+        "failed": 0,
+        "slowestMs": 1473
+      },
+      "app": {
+        "checks": 24,
+        "failed": 0,
+        "slowestMs": 455
+      }
+    },
+    "2026-11-24": {
+      "api": {
+        "checks": 25,
+        "failed": 0,
+        "slowestMs": 548
+      },
+      "website": {
+        "checks": 25,
+        "failed": 0,
+        "slowestMs": 660
+      },
+      "app": {
+        "checks": 25,
+        "failed": 0,
+        "slowestMs": 519
+      }
+    },
+    "2026-11-25": {
+      "api": {
+        "checks": 24,
+        "failed": 0,
+        "slowestMs": 606
+      },
+      "website": {
+        "checks": 24,
+        "failed": 0,
+        "slowestMs": 1483
+      },
+      "app": {
+        "checks": 24,
+        "failed": 0,
+        "slowestMs": 583
+      }
+    },
+    "2026-11-26": {
+      "api": {
+        "checks": 25,
+        "failed": 0,
+        "slowestMs": 580
+      },
+      "website": {
+        "checks": 25,
+        "failed": 0,
+        "slowestMs": 1346
+      },
+      "app": {
+        "checks": 25,
+        "failed": 0,
+        "slowestMs": 588
+      }
+    },
+    "2026-11-27": {
+      "api": {
+        "checks": 25,
+        "failed": 0,
+        "slowestMs": 531
+      },
+      "website": {
+        "checks": 25,
+        "failed": 0,
+        "slowestMs": 1248
+      },
+      "app": {
+        "checks": 25,
+        "failed": 0,
+        "slowestMs": 581
+      }
+    },
+    "2026-11-28": {
+      "api": {
+        "checks": 29,
+        "failed": 0,
+        "slowestMs": 743
+      },
+      "website": {
+        "checks": 29,
+        "failed": 0,
+        "slowestMs": 769
+      },
+      "app": {
+        "checks": 29,
+        "failed": 0,
+        "slowestMs": 613
+      }
+    },
+    "2026-11-29": {
+      "api": {
+        "checks": 29,
+        "failed": 0,
+        "slowestMs": 1805
+      },
+      "website": {
+        "checks": 29,
+        "failed": 0,
+        "slowestMs": 1665
+      },
+      "app": {
+        "checks": 29,
+        "failed": 0,
+        "slowestMs": 1664
+      }
+    },
+    "2026-11-30": {
+      "api": {
+        "checks": 22,
+        "failed": 0,
+        "slowestMs": 1022
+      },
+      "website": {
+        "checks": 22,
+        "failed": 0,
+        "slowestMs": 1461
+      },
+      "app": {
+        "checks": 22,
+        "failed": 0,
+        "slowestMs": 632
+      }
+    },
+    "2026-12-01": {
+      "api": {
+        "checks": 12,
+        "failed": 0,
+        "slowestMs": 1058
+      },
+      "website": {
+        "checks": 12,
+        "failed": 0,
+        "slowestMs": 774
+      },
+      "app": {
+        "checks": 12,
+        "failed": 0,
+        "slowestMs": 871
+      }
+    },
+    "2026-12-02": {
+      "api": {
+        "checks": 12,
+        "failed": 0,
+        "slowestMs": 1015
+      },
+      "website": {
+        "checks": 12,
+        "failed": 0,
+        "slowestMs": 940
+      },
+      "app": {
+        "checks": 12,
+        "failed": 0,
+        "slowestMs": 939
+      }
+    },
+    "2026-12-03": {
+      "api": {
+        "checks": 11,
+        "failed": 0,
+        "slowestMs": 695
+      },
+      "website": {
+        "checks": 11,
+        "failed": 0,
+        "slowestMs": 680
+      },
+      "app": {
+        "checks": 11,
+        "failed": 0,
+        "slowestMs": 506
+      }
+    },
+    "2026-12-04": {
+      "api": {
+        "checks": 23,
+        "failed": 0,
+        "slowestMs": 1153
+      },
+      "website": {
+        "checks": 23,
+        "failed": 0,
+        "slowestMs": 872
+      },
+      "app": {
+        "checks": 23,
+        "failed": 0,
+        "slowestMs": 690
+      }
+    },
+    "2026-12-05": {
+      "api": {
+        "checks": 28,
+        "failed": 0,
+        "slowestMs": 1361
+      },
+      "website": {
+        "checks": 28,
+        "failed": 0,
+        "slowestMs": 3628
+      },
+      "app": {
+        "checks": 28,
+        "failed": 0,
+        "slowestMs": 671
+      }
+    },
+    "2026-12-06": {
+      "api": {
+        "checks": 20,
+        "failed": 0,
+        "slowestMs": 842
+      },
+      "website": {
+        "checks": 20,
+        "failed": 0,
+        "slowestMs": 1431
+      },
+      "app": {
+        "checks": 20,
+        "failed": 0,
+        "slowestMs": 687
+      }
+    }
+  },
+  "keepDays": 90,
+  "services": [
+    {
+      "id": "api",
+      "name": "Inferra API"
+    },
+    {
+      "id": "website",
+      "name": "Website, documentation and console"
+    },
+    {
+      "id": "app",
+      "name": "Venndann app"
+    }
+  ]
+}
